@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "name": "temmy",
+      "role": "Guest"
+    },
+    {
+      "name": "bilaal",
+      "role": "Dev"
+    },
+    {
+      "name": "semmy",
+      "role": "Guest"
+    }
+  ]
+}
